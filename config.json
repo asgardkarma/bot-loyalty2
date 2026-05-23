@@ -1,0 +1,5 @@
+{
+  "botVersion": "2.0.0",
+  "defaultPrefix": "!",
+  "dashboardPort": 3000
+}
